@@ -127,7 +127,7 @@ public void run(String arg) {
     	
 //    	IJ.log("Macro Options: " + macroOptions);
     	
-    	String temp;	
+    	String temp;
     	selectedTaskVariant = taskVariant[0];
 
 		temp = "";
